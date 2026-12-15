@@ -1074,6 +1074,20 @@
         "tslib": "2.6.2",
       },
     },
+    "packages/pieces/community/baltic-firms": {
+      "name": "@activepieces/piece-baltic-firms",
+      "version": "0.0.1",
+      "dependencies": {
+        "@activepieces/core-piece-types": "workspace:*",
+        "@activepieces/core-utils": "workspace:*",
+        "@activepieces/pieces-common": "workspace:*",
+        "@activepieces/pieces-framework": "workspace:*",
+      },
+      "devDependencies": {
+        "tslib": "2.6.2",
+        "vitest": "5.0.5",
+      },
+    },
     "packages/pieces/community/bamboohr": {
       "name": "@activepieces/piece-bamboohr",
       "version": "0.3.8",
@@ -11782,6 +11796,8 @@
     "@activepieces/piece-azure-openai": ["@activepieces/piece-azure-openai@workspace:packages/pieces/community/azure-openai"],
 
     "@activepieces/piece-backblaze": ["@activepieces/piece-backblaze@workspace:packages/pieces/community/backblaze"],
+
+    "@activepieces/piece-baltic-firms": ["@activepieces/piece-baltic-firms@workspace:packages/pieces/community/baltic-firms"],
 
     "@activepieces/piece-bamboohr": ["@activepieces/piece-bamboohr@workspace:packages/pieces/community/bamboohr"],
 

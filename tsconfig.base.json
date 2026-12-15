@@ -159,6 +159,9 @@
       "@activepieces/piece-backblaze": [
         "packages/pieces/community/backblaze/src/index.ts"
       ],
+      "@activepieces/piece-baltic-firms": [
+        "packages/pieces/community/baltic-firms/src/index.ts"
+      ],
       "@activepieces/piece-bamboohr": [
         "packages/pieces/community/bamboohr/src/index.ts"
       ],
